@@ -10,6 +10,8 @@ import { Collapsible } from '@/components/ui/collapsible';
 import { WebBadge } from '@/components/web-badge';
 import { BottomTabInset, MaxContentWidth, Spacing } from '@/constants/theme';
 import { useTheme } from '@/hooks/use-theme';
+import { Link } from 'expo-router';
+  <Link href="/timer">Go to Timer</Link>
 
 export default function TabTwoScreen() {
   const safeAreaInsets = useSafeAreaInsets();
