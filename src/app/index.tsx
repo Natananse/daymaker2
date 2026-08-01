@@ -16,7 +16,7 @@ export default function Index() {
       <View style={styles.inputRow}>
         <TextInput
           style={styles.input}
-          placeholder="What would you like to focus on..."
+          placeholder="What would you like to focus onn..."
           value={input}
           onChangeText={setInput}
         />
